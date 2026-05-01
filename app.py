@@ -13,9 +13,9 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-RAG_BASE_URL    = os.getenv("RAG_BASE_URL")
+RAG_BASE_URL    = os.getenv("RAG_SERVICE_URL")
 if not RAG_BASE_URL:
-    raise RuntimeError("RAG_BASE_URL is not set in .env")
+    raise RuntimeError("RAG_SERVICE_URL is not set in .env")
 RAG_TIMEOUT     = float(os.getenv("RAG_TIMEOUT", "60"))
 RAG_RETRIES     = int(os.getenv("RAG_RETRIES", "3"))
 RAG_RETRY_DELAY = float(os.getenv("RAG_RETRY_DELAY", "2"))
